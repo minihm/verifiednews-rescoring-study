@@ -6,7 +6,7 @@ The write-up, with the results, the decisions they fed and the limits, is on the
 
 ## Pre-registration
 
-The study was pre-registered at commit e39135297cf8db0a0a59b804995de6e49ae48187 on 2026-10-09 (UTC) in the development repository, which stays private and is available on request. docs/FREEZE.md is included byte for byte; its references to internal planning files point at documents not included here.
+docs/FREEZE.md is the pre-registration as committed on 2026-10-09 at commit e391352 in the private development repository, followed by 2 dated amendments appended after it. The original ends at line 103: lines 1 to 103 are the freeze-commit version byte for byte (sha256 cae949fc3841230616a63c6a8ec8d1d73a36f06338f7af7d7a9f784e25cace65), and the amendments begin after the rule at line 105. The development repository stays private and is available on request. Its references to internal planning files point at documents not included here.
 
 ## Check it yourself
 
