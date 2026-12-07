@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 296" width="320" height="296" role="img" aria-labelledby="t d">
+<title id="t">Hold-up of V1 and V2 verdicts by age at T1</title><desc id="d">Line with 95% intervals. 0 to 30 days 96.7%, 31 to 90 days 98.6%, over 90 days 92.8%.</desc>
+<style>
+  .ink { fill: var(--ink, #1f1f1f); }
+  .muted { fill: var(--ink-muted, #6b6b6b); }
+  .accent { fill: var(--accent, #8e3041); }
+  .linefill { fill: var(--line, #d4d4d4); }
+  .stroke-ink { stroke: var(--ink, #1f1f1f); }
+  .stroke-accent { stroke: var(--accent, #8e3041); }
+  .grid { stroke: var(--line, #d4d4d4); stroke-width: 1; }
+  .axis { stroke: var(--ink-muted, #6b6b6b); stroke-width: 1; }
+  text { font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace); font-size: 13px; }
+  .tick { font-size: 13px; }
+  .label { font-size: 13px; }
+  .value { font-size: 13px; }
+</style>
+<line class="grid" x1="52" y1="196.0" x2="304" y2="196.0"/>
+<text class="tick muted" x="42" y="200.0" text-anchor="end">0%</text>
+<line class="grid" x1="52" y1="152.0" x2="304" y2="152.0"/>
+<text class="tick muted" x="42" y="156.0" text-anchor="end">25%</text>
+<line class="grid" x1="52" y1="108.0" x2="304" y2="108.0"/>
+<text class="tick muted" x="42" y="112.0" text-anchor="end">50%</text>
+<line class="grid" x1="52" y1="64.0" x2="304" y2="64.0"/>
+<text class="tick muted" x="42" y="68.0" text-anchor="end">75%</text>
+<line class="grid" x1="52" y1="20.0" x2="304" y2="20.0"/>
+<text class="tick muted" x="42" y="24.0" text-anchor="end">100%</text>
+<polyline points="94.0,25.7 178.0,22.5 262.0,32.7" fill="none" class="stroke-ink" stroke-width="2"/>
+<line class="stroke-ink" x1="94.0" y1="34.2" x2="94.0" y2="20.0" stroke-width="2" stroke-linecap="round"/>
+<circle class="ink" cx="94.0" cy="25.7" r="5"><title>0-30 days: 96.7% held up (95% interval 92.0% to 100.0%; 29 resolved claims)</title></circle>
+<line class="stroke-ink" x1="178.0" y1="25.8" x2="178.0" y2="20.0" stroke-width="2" stroke-linecap="round"/>
+<circle class="ink" cx="178.0" cy="22.5" r="5"><title>31-90 days: 98.6% held up (95% interval 96.7% to 100.0%; 59 resolved claims)</title></circle>
+<line class="stroke-ink" x1="262.0" y1="52.5" x2="262.0" y2="20.0" stroke-width="2" stroke-linecap="round"/>
+<circle class="ink" cx="262.0" cy="32.7" r="5"><title>over 90 days: 92.8% held up (95% interval 81.5% to 100.0%; 30 resolved claims)</title></circle>
+<text class="tick muted" x="94.0" y="216" text-anchor="middle" data-full="0-30 days">0-30</text>
+<text class="value ink" x="94.0" y="240" text-anchor="middle">96.7%</text>
+<text class="value muted" x="94.0" y="257" text-anchor="middle">n=29</text>
+<text class="tick muted" x="178.0" y="216" text-anchor="middle" data-full="31-90 days">31-90</text>
+<text class="value ink" x="178.0" y="240" text-anchor="middle">98.6%</text>
+<text class="value muted" x="178.0" y="257" text-anchor="middle">n=59</text>
+<text class="tick muted" x="262.0" y="216" text-anchor="middle" data-full="over 90 days">over 90</text>
+<text class="value ink" x="262.0" y="240" text-anchor="middle">92.8%</text>
+<text class="value muted" x="262.0" y="257" text-anchor="middle">n=30</text>
+<text class="tick muted" x="178.0" y="284" text-anchor="middle">age of the claim at T1, in days</text>
+</svg>

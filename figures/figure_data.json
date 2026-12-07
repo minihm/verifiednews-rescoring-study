@@ -1,0 +1,83 @@
+{
+ "source": "t1/analysis.py at tag freeze-v1; numbers identical to docs/RESULTS.md",
+ "strata": [
+  {
+   "key": "V1",
+   "name": "V1 Verified",
+   "estimate": 0.9859154929577465,
+   "lo": 0.9629629629629629,
+   "hi": 1.0,
+   "interval": "cluster bootstrap",
+   "resolved": 40
+  },
+  {
+   "key": "V2_sonar",
+   "name": "V2 Corroborated, Sonar-checked",
+   "estimate": 0.9475186649099694,
+   "lo": 0.8722283205268936,
+   "hi": 0.9935532802427001,
+   "interval": "cluster bootstrap",
+   "resolved": 37
+  },
+  {
+   "key": "V2_mechanical",
+   "name": "V2 Corroborated, mechanical rule",
+   "estimate": 0.9642479373810028,
+   "lo": 0.8992115917323673,
+   "hi": 1.0,
+   "interval": "cluster bootstrap",
+   "resolved": 41
+  },
+  {
+   "key": "V4",
+   "name": "V4 Contested",
+   "estimate": 0.23909774436090223,
+   "lo": 0.17283408325886443,
+   "hi": 0.30536140546294,
+   "interval": "FPC",
+   "resolved": 117
+  }
+ ],
+ "age": [
+  {
+   "band": "0-30",
+   "n_valid_label": 36,
+   "resolved": 29,
+   "estimate": 0.9674225487064836,
+   "lo": 0.9195130199526547,
+   "hi": 1.0
+  },
+  {
+   "band": "31-90",
+   "n_valid_label": 71,
+   "resolved": 59,
+   "estimate": 0.9858431644691187,
+   "lo": 0.967113444797568,
+   "hi": 1.0
+  },
+  {
+   "band": "over 90",
+   "n_valid_label": 34,
+   "resolved": 30,
+   "estimate": 0.9279088258680095,
+   "lo": 0.8151878062057702,
+   "hi": 1.0
+  }
+ ],
+ "v4_age": {
+  "0-30": 0.17948717948717952,
+  "31-90": 0.29752066115702475,
+  "over 90": 0.2156862745098039
+ },
+ "anatomy": {
+  "resolved": 117,
+  "held": 0.23909774436090223,
+  "overturned": 0.7609022556390977,
+  "overturned_lo": 0.69463859453706,
+  "overturned_hi": 0.8271659167411356,
+  "week_one_model_dates": 0.6842105263157895,
+  "undated_model_dates": 0.07669172932330826,
+  "superseded_model_dates": 0.0,
+  "week_one_with_page_age": 0.7609022556390977
+ }
+}

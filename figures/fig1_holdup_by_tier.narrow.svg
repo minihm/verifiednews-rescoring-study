@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 304" width="320" height="304" role="img" aria-labelledby="t d">
+<title id="t">Hold-up of week-one verdicts by tier</title><desc id="d">Dot-and-whisker chart. V1 98.6%, V2 Sonar-checked 94.8%, V2 mechanical 96.4%, V4 23.9%, with 95% intervals.</desc>
+<style>
+  .ink { fill: var(--ink, #1f1f1f); }
+  .muted { fill: var(--ink-muted, #6b6b6b); }
+  .accent { fill: var(--accent, #8e3041); }
+  .linefill { fill: var(--line, #d4d4d4); }
+  .stroke-ink { stroke: var(--ink, #1f1f1f); }
+  .stroke-accent { stroke: var(--accent, #8e3041); }
+  .grid { stroke: var(--line, #d4d4d4); stroke-width: 1; }
+  .axis { stroke: var(--ink-muted, #6b6b6b); stroke-width: 1; }
+  text { font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace); font-size: 13px; }
+  .tick { font-size: 13px; }
+  .label { font-size: 13px; }
+  .value { font-size: 13px; }
+</style>
+<line class="grid" x1="20.0" y1="38" x2="20.0" y2="58"/>
+<line class="grid" x1="20.0" y1="88" x2="20.0" y2="108"/>
+<line class="grid" x1="20.0" y1="138" x2="20.0" y2="158"/>
+<line class="grid" x1="20.0" y1="188" x2="20.0" y2="218"/>
+<text class="tick muted" x="20.0" y="236" text-anchor="middle">0%</text>
+<line class="grid" x1="90.0" y1="38" x2="90.0" y2="58"/>
+<line class="grid" x1="90.0" y1="88" x2="90.0" y2="108"/>
+<line class="grid" x1="90.0" y1="138" x2="90.0" y2="158"/>
+<line class="grid" x1="90.0" y1="188" x2="90.0" y2="218"/>
+<text class="tick muted" x="90.0" y="236" text-anchor="middle">25%</text>
+<line class="grid" x1="160.0" y1="38" x2="160.0" y2="58"/>
+<line class="grid" x1="160.0" y1="88" x2="160.0" y2="108"/>
+<line class="grid" x1="160.0" y1="138" x2="160.0" y2="158"/>
+<line class="grid" x1="160.0" y1="188" x2="160.0" y2="218"/>
+<text class="tick muted" x="160.0" y="236" text-anchor="middle">50%</text>
+<line class="grid" x1="230.0" y1="38" x2="230.0" y2="58"/>
+<line class="grid" x1="230.0" y1="88" x2="230.0" y2="108"/>
+<line class="grid" x1="230.0" y1="138" x2="230.0" y2="158"/>
+<line class="grid" x1="230.0" y1="188" x2="230.0" y2="218"/>
+<text class="tick muted" x="230.0" y="236" text-anchor="middle">75%</text>
+<line class="grid" x1="300.0" y1="38" x2="300.0" y2="58"/>
+<line class="grid" x1="300.0" y1="88" x2="300.0" y2="108"/>
+<line class="grid" x1="300.0" y1="138" x2="300.0" y2="158"/>
+<line class="grid" x1="300.0" y1="188" x2="300.0" y2="218"/>
+<text class="tick muted" x="300.0" y="236" text-anchor="middle">100%</text>
+<text class="label ink" x="20" y="34" text-anchor="start" data-full="V1 Verified">V1 Verified</text>
+<text class="value muted" x="300" y="34" text-anchor="end">98.6% (n=40)</text>
+<line class="stroke-ink" x1="289.6" y1="48" x2="300.0" y2="48" stroke-width="2" stroke-linecap="round"/>
+<circle class="ink" cx="296.1" cy="48" r="5"><title>V1 Verified: 98.6% held up (95% cluster bootstrap interval 96.3% to 100.0%; 40 resolved claims)</title></circle>
+<text class="label ink" x="20" y="84" text-anchor="start" data-full="V2 Corroborated, Sonar-checked">V2 Sonar-checked</text>
+<text class="value muted" x="300" y="84" text-anchor="end">94.8% (n=37)</text>
+<line class="stroke-ink" x1="264.2" y1="98" x2="298.2" y2="98" stroke-width="2" stroke-linecap="round"/>
+<circle class="ink" cx="285.3" cy="98" r="5"><title>V2 Corroborated, Sonar-checked: 94.8% held up (95% cluster bootstrap interval 87.2% to 99.4%; 37 resolved claims)</title></circle>
+<text class="label ink" x="20" y="134" text-anchor="start" data-full="V2 Corroborated, mechanical rule">V2 mechanical rule</text>
+<text class="value muted" x="300" y="134" text-anchor="end">96.4% (n=41)</text>
+<line class="stroke-ink" x1="271.8" y1="148" x2="300.0" y2="148" stroke-width="2" stroke-linecap="round"/>
+<circle class="ink" cx="290.0" cy="148" r="5"><title>V2 Corroborated, mechanical rule: 96.4% held up (95% cluster bootstrap interval 89.9% to 100.0%; 41 resolved claims)</title></circle>
+<text class="label ink" x="20" y="184" text-anchor="start" data-full="V4 Contested">V4 Contested</text>
+<text class="value muted" x="300" y="184" text-anchor="end">23.9% (n=117)</text>
+<line class="stroke-ink" x1="68.4" y1="198" x2="105.5" y2="198" stroke-width="2" stroke-linecap="round"/>
+<circle class="ink" cx="86.9" cy="198" r="5"><title>V4 Contested: 23.9% held up (95% FPC interval 17.3% to 30.5%; 117 resolved claims)</title></circle>
+<text class="tick muted" x="160.0" y="262" text-anchor="middle">share of week-one verdicts</text>
+<text class="tick muted" x="160.0" y="279" text-anchor="middle">that held up at T1</text>
+</svg>

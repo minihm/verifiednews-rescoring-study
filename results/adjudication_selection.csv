@@ -1,0 +1,276 @@
+claim_id,stratum,agrees,reason,share
+24471,V1,False,disagreement,0.25
+25032,V1,False,disagreement,0.25
+25938,V1,False,disagreement,0.25
+27331,V1,False,disagreement,0.25
+28963,V1,False,disagreement,0.25
+30074,V1,False,disagreement,0.25
+30292,V1,False,disagreement,0.25
+30337,V1,False,disagreement,0.25
+30554,V1,False,disagreement,0.25
+31991,V1,False,disagreement,0.25
+29585,V1,True,agreement share 25%,0.25
+24534,V1,True,agreement share 25%,0.25
+24161,V1,True,agreement share 25%,0.25
+30997,V1,True,agreement share 25%,0.25
+23604,V1,True,agreement share 25%,0.25
+24262,V1,True,agreement share 25%,0.25
+21217,V1,True,agreement share 25%,0.25
+25071,V1,True,agreement share 25%,0.25
+21274,V1,True,agreement share 25%,0.25
+24173,V1,True,agreement share 25%,0.25
+17933,V1,True,agreement share 25%,0.25
+29722,V1,True,agreement share 25%,0.25
+22918,V1,True,agreement share 25%,0.25
+25699,V1,True,agreement share 25%,0.25
+23532,V1,True,agreement share 25%,0.25
+29191,V1,True,agreement share 25%,0.25
+30310,V1,True,agreement share 25%,0.25
+28438,V1,True,agreement share 25%,0.25
+30733,V1,True,agreement share 25%,0.25
+32293,V1,True,agreement share 25%,0.25
+21032,V1,True,agreement share 25%,0.25
+23990,V1,True,agreement share 25%,0.25
+11758,V1,True,agreement share 25%,0.25
+23074,V1,True,agreement share 25%,0.25
+25076,V1,True,agreement share 25%,0.25
+32017,V1,True,agreement share 25%,0.25
+29182,V1,True,agreement share 25%,0.25
+32693,V1,True,agreement share 25%,0.25
+24984,V1,True,agreement share 25%,0.25
+28898,V1,True,agreement share 25%,0.25
+26561,V1,True,agreement share 25%,0.25
+21770,V1,True,agreement share 25%,0.25
+31577,V1,True,agreement share 25%,0.25
+32290,V1,True,agreement share 25%,0.25
+28482,V1,True,agreement share 25%,0.25
+11112,V2_sonar,False,disagreement,0.25
+18283,V2_sonar,False,disagreement,0.25
+24100,V2_sonar,False,disagreement,0.25
+27465,V2_sonar,False,disagreement,0.25
+28563,V2_sonar,False,disagreement,0.25
+28737,V2_sonar,False,disagreement,0.25
+29542,V2_sonar,False,disagreement,0.25
+29958,V2_sonar,False,disagreement,0.25
+30317,V2_sonar,False,disagreement,0.25
+30425,V2_sonar,False,disagreement,0.25
+31499,V2_sonar,False,disagreement,0.25
+31811,V2_sonar,False,disagreement,0.25
+32148,V2_sonar,False,disagreement,0.25
+17283,V2_sonar,True,agreement share 25%,0.25
+31667,V2_sonar,True,agreement share 25%,0.25
+28444,V2_sonar,True,agreement share 25%,0.25
+21501,V2_sonar,True,agreement share 25%,0.25
+32576,V2_sonar,True,agreement share 25%,0.25
+32134,V2_sonar,True,agreement share 25%,0.25
+18423,V2_sonar,True,agreement share 25%,0.25
+24884,V2_sonar,True,agreement share 25%,0.25
+29615,V2_sonar,True,agreement share 25%,0.25
+24441,V2_sonar,True,agreement share 25%,0.25
+29751,V2_sonar,True,agreement share 25%,0.25
+19288,V2_sonar,True,agreement share 25%,0.25
+31237,V2_sonar,True,agreement share 25%,0.25
+24785,V2_sonar,True,agreement share 25%,0.25
+29198,V2_sonar,True,agreement share 25%,0.25
+24740,V2_sonar,True,agreement share 25%,0.25
+17873,V2_sonar,True,agreement share 25%,0.25
+19232,V2_sonar,True,agreement share 25%,0.25
+26197,V2_sonar,True,agreement share 25%,0.25
+30713,V2_sonar,True,agreement share 25%,0.25
+26161,V2_sonar,True,agreement share 25%,0.25
+25289,V2_sonar,True,agreement share 25%,0.25
+22637,V2_sonar,True,agreement share 25%,0.25
+30036,V2_sonar,True,agreement share 25%,0.25
+27751,V2_sonar,True,agreement share 25%,0.25
+20055,V2_sonar,True,agreement share 25%,0.25
+29066,V2_sonar,True,agreement share 25%,0.25
+24004,V2_sonar,True,agreement share 25%,0.25
+19650,V2_sonar,True,agreement share 25%,0.25
+24159,V2_sonar,True,agreement share 25%,0.25
+30326,V2_sonar,True,agreement share 25%,0.25
+11688,V2_sonar,True,agreement share 25%,0.25
+20311,V2_sonar,True,agreement share 25%,0.25
+32391,V2_sonar,True,agreement share 25%,0.25
+10524,V2_mechanical,False,disagreement,0.25
+14993,V2_mechanical,False,disagreement,0.25
+19346,V2_mechanical,False,disagreement,0.25
+20399,V2_mechanical,False,disagreement,0.25
+20811,V2_mechanical,False,disagreement,0.25
+22478,V2_mechanical,False,disagreement,0.25
+23089,V2_mechanical,False,disagreement,0.25
+25114,V2_mechanical,False,disagreement,0.25
+25117,V2_mechanical,False,disagreement,0.25
+29421,V2_mechanical,False,disagreement,0.25
+29487,V2_mechanical,False,disagreement,0.25
+30633,V2_mechanical,False,disagreement,0.25
+30951,V2_mechanical,False,disagreement,0.25
+32218,V2_mechanical,False,disagreement,0.25
+32772,V2_mechanical,False,disagreement,0.25
+28608,V2_mechanical,True,agreement share 25%,0.25
+20825,V2_mechanical,True,agreement share 25%,0.25
+32314,V2_mechanical,True,agreement share 25%,0.25
+20221,V2_mechanical,True,agreement share 25%,0.25
+31566,V2_mechanical,True,agreement share 25%,0.25
+17958,V2_mechanical,True,agreement share 25%,0.25
+28002,V2_mechanical,True,agreement share 25%,0.25
+26241,V2_mechanical,True,agreement share 25%,0.25
+21440,V2_mechanical,True,agreement share 25%,0.25
+22667,V2_mechanical,True,agreement share 25%,0.25
+17948,V2_mechanical,True,agreement share 25%,0.25
+22797,V2_mechanical,True,agreement share 25%,0.25
+30698,V2_mechanical,True,agreement share 25%,0.25
+26219,V2_mechanical,True,agreement share 25%,0.25
+32265,V2_mechanical,True,agreement share 25%,0.25
+24038,V2_mechanical,True,agreement share 25%,0.25
+27130,V2_mechanical,True,agreement share 25%,0.25
+25145,V2_mechanical,True,agreement share 25%,0.25
+28147,V2_mechanical,True,agreement share 25%,0.25
+22039,V2_mechanical,True,agreement share 25%,0.25
+27410,V2_mechanical,True,agreement share 25%,0.25
+23138,V2_mechanical,True,agreement share 25%,0.25
+25758,V2_mechanical,True,agreement share 25%,0.25
+22774,V2_mechanical,True,agreement share 25%,0.25
+25317,V2_mechanical,True,agreement share 25%,0.25
+11310,V2_mechanical,True,agreement share 25%,0.25
+19982,V2_mechanical,True,agreement share 25%,0.25
+25140,V2_mechanical,True,agreement share 25%,0.25
+24307,V2_mechanical,True,agreement share 25%,0.25
+17441,V2_mechanical,True,agreement share 25%,0.25
+29489,V2_mechanical,True,agreement share 25%,0.25
+17443,V2_mechanical,True,agreement share 25%,0.25
+20945,V2_mechanical,True,agreement share 25%,0.25
+30308,V2_mechanical,True,agreement share 25%,0.25
+9376,V4,False,disagreement,0.25
+9927,V4,False,disagreement,0.25
+10531,V4,False,disagreement,0.25
+11343,V4,False,disagreement,0.25
+11784,V4,False,disagreement,0.25
+11833,V4,False,disagreement,0.25
+17559,V4,False,disagreement,0.25
+17564,V4,False,disagreement,0.25
+17568,V4,False,disagreement,0.25
+17781,V4,False,disagreement,0.25
+18163,V4,False,disagreement,0.25
+18164,V4,False,disagreement,0.25
+18215,V4,False,disagreement,0.25
+18435,V4,False,disagreement,0.25
+18437,V4,False,disagreement,0.25
+18765,V4,False,disagreement,0.25
+18772,V4,False,disagreement,0.25
+18796,V4,False,disagreement,0.25
+18923,V4,False,disagreement,0.25
+19079,V4,False,disagreement,0.25
+19159,V4,False,disagreement,0.25
+19192,V4,False,disagreement,0.25
+19195,V4,False,disagreement,0.25
+19225,V4,False,disagreement,0.25
+19230,V4,False,disagreement,0.25
+19238,V4,False,disagreement,0.25
+19707,V4,False,disagreement,0.25
+19907,V4,False,disagreement,0.25
+20123,V4,False,disagreement,0.25
+20140,V4,False,disagreement,0.25
+20553,V4,False,disagreement,0.25
+20560,V4,False,disagreement,0.25
+20561,V4,False,disagreement,0.25
+20589,V4,False,disagreement,0.25
+20661,V4,False,disagreement,0.25
+20662,V4,False,disagreement,0.25
+20910,V4,False,disagreement,0.25
+20911,V4,False,disagreement,0.25
+20916,V4,False,disagreement,0.25
+21029,V4,False,disagreement,0.25
+21035,V4,False,disagreement,0.25
+21225,V4,False,disagreement,0.25
+21272,V4,False,disagreement,0.25
+21614,V4,False,disagreement,0.25
+21622,V4,False,disagreement,0.25
+21695,V4,False,disagreement,0.25
+21755,V4,False,disagreement,0.25
+21776,V4,False,disagreement,0.25
+21777,V4,False,disagreement,0.25
+21778,V4,False,disagreement,0.25
+21785,V4,False,disagreement,0.25
+21790,V4,False,disagreement,0.25
+21796,V4,False,disagreement,0.25
+21859,V4,False,disagreement,0.25
+21918,V4,False,disagreement,0.25
+21921,V4,False,disagreement,0.25
+21946,V4,False,disagreement,0.25
+21986,V4,False,disagreement,0.25
+21997,V4,False,disagreement,0.25
+22000,V4,False,disagreement,0.25
+22001,V4,False,disagreement,0.25
+22006,V4,False,disagreement,0.25
+22131,V4,False,disagreement,0.25
+22136,V4,False,disagreement,0.25
+22149,V4,False,disagreement,0.25
+22389,V4,False,disagreement,0.25
+22509,V4,False,disagreement,0.25
+22635,V4,False,disagreement,0.25
+22857,V4,False,disagreement,0.25
+23260,V4,False,disagreement,0.25
+23270,V4,False,disagreement,0.25
+23276,V4,False,disagreement,0.25
+23806,V4,False,disagreement,0.25
+23807,V4,False,disagreement,0.25
+24135,V4,False,disagreement,0.25
+24137,V4,False,disagreement,0.25
+24160,V4,False,disagreement,0.25
+24272,V4,False,disagreement,0.25
+24273,V4,False,disagreement,0.25
+24280,V4,False,disagreement,0.25
+24745,V4,False,disagreement,0.25
+24914,V4,False,disagreement,0.25
+25059,V4,False,disagreement,0.25
+25060,V4,False,disagreement,0.25
+25227,V4,False,disagreement,0.25
+25396,V4,False,disagreement,0.25
+25397,V4,False,disagreement,0.25
+25407,V4,False,disagreement,0.25
+25816,V4,False,disagreement,0.25
+25939,V4,False,disagreement,0.25
+26276,V4,False,disagreement,0.25
+26742,V4,False,disagreement,0.25
+26744,V4,False,disagreement,0.25
+27599,V4,False,disagreement,0.25
+28070,V4,False,disagreement,0.25
+28110,V4,False,disagreement,0.25
+28120,V4,False,disagreement,0.25
+28128,V4,False,disagreement,0.25
+28174,V4,False,disagreement,0.25
+28290,V4,False,disagreement,0.25
+28529,V4,False,disagreement,0.25
+28571,V4,False,disagreement,0.25
+28576,V4,False,disagreement,0.25
+29082,V4,False,disagreement,0.25
+29086,V4,False,disagreement,0.25
+29155,V4,False,disagreement,0.25
+29235,V4,False,disagreement,0.25
+29237,V4,False,disagreement,0.25
+29238,V4,False,disagreement,0.25
+29287,V4,False,disagreement,0.25
+29532,V4,False,disagreement,0.25
+29618,V4,False,disagreement,0.25
+29892,V4,False,disagreement,0.25
+29901,V4,False,disagreement,0.25
+29955,V4,False,disagreement,0.25
+29973,V4,False,disagreement,0.25
+30038,V4,False,disagreement,0.25
+30047,V4,False,disagreement,0.25
+30334,V4,False,disagreement,0.25
+30335,V4,False,disagreement,0.25
+30340,V4,False,disagreement,0.25
+30494,V4,False,disagreement,0.25
+30547,V4,False,disagreement,0.25
+30982,V4,False,disagreement,0.25
+31375,V4,False,disagreement,0.25
+31575,V4,False,disagreement,0.25
+31816,V4,False,disagreement,0.25
+31998,V4,False,disagreement,0.25
+32035,V4,False,disagreement,0.25
+29788,V4,True,agreement share 25%,0.25
+32874,V4,True,agreement share 25%,0.25
+17779,V4,True,agreement share 25%,0.25
+28304,V4,True,agreement share 25%,0.25
+31382,V4,True,agreement share 25%,0.25

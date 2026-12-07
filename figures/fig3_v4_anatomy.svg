@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" width="720" height="170" role="img" aria-labelledby="t d">
+<title id="t">Anatomy of week-one V4 Contested verdicts</title><desc id="d">Stacked bar of 117 resolved V4 claims: held 23.9%, overturned on week-one evidence 68.4%, overturned without a model-given date 7.7%.</desc>
+<style>
+  .ink { fill: var(--ink, #1f1f1f); }
+  .muted { fill: var(--ink-muted, #6b6b6b); }
+  .accent { fill: var(--accent, #8e3041); }
+  .linefill { fill: var(--line, #d4d4d4); }
+  .stroke-ink { stroke: var(--ink, #1f1f1f); }
+  .stroke-accent { stroke: var(--accent, #8e3041); }
+  .grid { stroke: var(--line, #d4d4d4); stroke-width: 1; }
+  .axis { stroke: var(--ink-muted, #6b6b6b); stroke-width: 1; }
+  text { font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace); font-size: 12px; }
+  .tick { font-size: 11px; }
+  .label { font-size: 12px; }
+  .value { font-size: 11px; }
+</style>
+<defs><clipPath id="barclip"><rect x="30" y="40" width="660" height="34" rx="4"/></clipPath></defs>
+<rect class="muted" x="30.0" y="40" width="156.8" height="34" clip-path="url(#barclip)"><title>Denial held up: 23.9%</title></rect>
+<rect class="accent" x="188.8" y="40" width="449.6" height="34" clip-path="url(#barclip)"><title>Overturned, contradicting evidence published within 7 days: 68.4%</title></rect>
+<rect class="linefill" x="640.4" y="40" width="49.6" height="34" clip-path="url(#barclip)"><title>Overturned, no model-given date on the contradicting source: 7.7%</title></rect>
+<text class="value muted" x="108.9" y="30" text-anchor="middle">held 23.9%</text>
+<text class="label accent" x="413.6" y="30" text-anchor="middle" font-weight="600">overturned on week-one evidence 68.4%</text>
+<text class="value muted" x="690.0" y="30" text-anchor="end">undated 7.7%</text>
+<path d="M187.8,82 V88 H690.0 V82" fill="none" class="stroke-ink" stroke-width="1.5"/>
+<text class="value muted" x="438.9" y="106" text-anchor="middle">all overturned 76.1% (95% interval 69.5% to 82.7%; 117 resolved claims)</text>
+<text class="tick muted" x="30.0" y="140" text-anchor="middle">0%</text>
+<text class="tick muted" x="195.0" y="140" text-anchor="middle">25%</text>
+<text class="tick muted" x="360.0" y="140" text-anchor="middle">50%</text>
+<text class="tick muted" x="525.0" y="140" text-anchor="middle">75%</text>
+<text class="tick muted" x="690.0" y="140" text-anchor="middle">100%</text>
+</svg>

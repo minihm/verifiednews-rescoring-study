@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 271" width="320" height="271" role="img" aria-labelledby="t d">
+<title id="t">Anatomy of week-one V4 Contested verdicts</title><desc id="d">Stacked bar of 117 resolved V4 claims: held 23.9%, overturned on week-one evidence 68.4%, overturned without a model-given date 7.7%.</desc>
+<style>
+  .ink { fill: var(--ink, #1f1f1f); }
+  .muted { fill: var(--ink-muted, #6b6b6b); }
+  .accent { fill: var(--accent, #8e3041); }
+  .linefill { fill: var(--line, #d4d4d4); }
+  .stroke-ink { stroke: var(--ink, #1f1f1f); }
+  .stroke-accent { stroke: var(--accent, #8e3041); }
+  .grid { stroke: var(--line, #d4d4d4); stroke-width: 1; }
+  .axis { stroke: var(--ink-muted, #6b6b6b); stroke-width: 1; }
+  text { font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace); font-size: 13px; }
+  .tick { font-size: 13px; }
+  .label { font-size: 13px; }
+  .value { font-size: 13px; }
+</style>
+<defs><clipPath id="barclip"><rect x="16" y="16" width="288" height="34" rx="4"/></clipPath></defs>
+<rect class="muted" x="16.0" y="16" width="67.9" height="34" clip-path="url(#barclip)"><title>Denial held up: 23.9%</title></rect>
+<rect class="accent" x="85.9" y="16" width="195.1" height="34" clip-path="url(#barclip)"><title>Overturned, contradicting evidence published within 7 days: 68.4%</title></rect>
+<rect class="linefill" x="282.9" y="16" width="21.1" height="34" clip-path="url(#barclip)"><title>Overturned, no model-given date on the contradicting source: 7.7%</title></rect>
+<path d="M84.9,58 V64 H304.0 V58" fill="none" class="stroke-ink" stroke-width="1.5"/>
+<text class="value muted" x="194.4" y="82" text-anchor="middle">all overturned 76.1%</text>
+<text class="value muted" x="194.4" y="99" text-anchor="middle">95% interval 69.5% to 82.7%</text>
+<text class="value muted" x="194.4" y="116" text-anchor="middle">117 resolved claims</text>
+<text class="tick muted" x="16.0" y="147" text-anchor="middle">0%</text>
+<text class="tick muted" x="88.0" y="147" text-anchor="middle">25%</text>
+<text class="tick muted" x="160.0" y="147" text-anchor="middle">50%</text>
+<text class="tick muted" x="232.0" y="147" text-anchor="middle">75%</text>
+<text class="tick muted" x="304.0" y="147" text-anchor="middle">100%</text>
+<rect class="muted" x="16" y="166" width="12" height="12" rx="2" data-legend="1" aria-hidden="true"/>
+<text class="value muted" x="36" y="177" text-anchor="start">held 23.9%</text>
+<rect class="accent" x="16" y="191" width="12" height="12" rx="2" data-legend="1" aria-hidden="true"/>
+<text class="label accent" font-weight="600" x="36" y="202" text-anchor="start">overturned on week-one</text>
+<text class="label accent" font-weight="600" x="36" y="219" text-anchor="start">evidence 68.4%</text>
+<rect class="linefill" x="16" y="233" width="12" height="12" rx="2" data-legend="1" aria-hidden="true"/>
+<text class="value muted" x="36" y="244" text-anchor="start">undated 7.7%</text>
+</svg>

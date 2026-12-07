@@ -1,0 +1,24 @@
+# Excluded by location, not by file extension. Anything that lands in these
+# directories stays local, whatever its type. Do not add negation entries
+# under an ignored directory; they fail silently.
+
+# Captured data, databases and raw API responses
+/data/
+/raw/
+/outputs/
+
+# Credentials and local environment
+/.env
+/.env.*
+/secrets/
+
+# Screenshots and scratch
+/screenshots/
+/scratch/
+
+# Tooling noise
+__pycache__/
+.DS_Store
+
+# Portfolio-site media captures, never committed
+/media-export/
